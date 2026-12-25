@@ -66,3 +66,11 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Android Studio and Gradle
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+*.apk
